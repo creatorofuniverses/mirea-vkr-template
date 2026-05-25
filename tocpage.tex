@@ -1,5 +1,8 @@
-\newpage 
-\begin{center}
-    \tableofcontents
-\end{center}
-\newpage 
+% МУ: заголовок «СОДЕРЖАНИЕ» — по центру, прописными, 1-й уровень.
+% Сам список — по левому краю с отточием (стандартное поведение LaTeX).
+% Страница содержания входит в общую нумерацию, но номер на ней не ставится.
+\clearpage
+\thispagestyle{empty}
+\renewcommand{\contentsname}{\hfill СОДЕРЖАНИЕ\hfill}
+\tableofcontents
+\clearpage

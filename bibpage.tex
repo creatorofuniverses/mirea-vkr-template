@@ -1,5 +1,6 @@
-\newpage
-\renewcommand*\refname{Источники} % Эта строка заменяет название References на Источники
-\nocite{*}
-\bibliography{refs}
-\addcontentsline{toc}{section}{Источники}
+% МУ разд. 5: «СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ», ссылки [N] по ГОСТ Р 7.0.5-2008.
+% Источники — в порядке появления ссылок в тексте (sorting=none в biblatex).
+% Без \nocite{*} — в список попадают только реально процитированные источники.
+\clearpage
+\printbibliography[title={Список использованных источников}]
+\addcontentsline{toc}{section}{Список использованных источников}
