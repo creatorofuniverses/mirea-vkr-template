@@ -69,6 +69,42 @@
 % Перенос текста при переполнении
 \emergencystretch=25pt
 
+%%%%%%%%%%%%%%% Заголовки по МУ РТУ МИРЭА (табл. 2.1) %%%%%%%%%%%%%%%
+% 1 ур.: 18 пт, ВСЕ ПРОПИСНЫЕ, полужирный, с новой страницы, отступ слева 1,25 см.
+% 2 ур.: 16 пт, полужирный, интервал перед 15 мм / после 10 мм.
+% 3 ур.: 14 пт, полужирный, интервал перед 15 мм / после 10 мм.
+\titleformat{\section}
+  {\normalfont\fontsize{18}{22}\bfseries\MakeUppercase}
+  {\thesection}{1ex}{}
+\titlespacing*{\section}{1.25cm}{0pt}{10mm}
+
+\titleformat{\subsection}
+  {\normalfont\fontsize{16}{20}\bfseries}
+  {\thesubsection}{1ex}{}
+\titlespacing*{\subsection}{1.25cm}{15mm}{10mm}
+
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{14}{18}\bfseries}
+  {\thesubsubsection}{1ex}{}
+\titlespacing*{\subsubsection}{1.25cm}{15mm}{10mm}
+
+% Каждый раздел 1-го уровня — с новой страницы
+\let\oldsection\section
+\renewcommand{\section}{\clearpage\oldsection}
+
+%%%%%%%%%%%%%%% Нумерация страниц (МУ п.2) %%%%%%%%%%%%%%%
+% Номер страницы — по центру внизу, TNR 12 пт. Титул/задание/содержание — без номера, но в общей нумерации.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\fontsize{12}{14}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\fontsize{12}{14}\selectfont\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
 
 % настройка подсветки кода и окружения для листингов
 %\usemintedstyle{colorful} % делает подсветку для кода

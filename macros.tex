@@ -1,31 +1,31 @@
-% Список пользовательских команд 
+% Список пользовательских команд
 
 %%%%%%%%%%%% \image %%%%%%%%%%%%%%%%%%
+% МУ: рисунок по центру без отступа, подпись «Рисунок N.N — Название» под рисунком,
+% TNR 12 пт, по центру, без точки в конце.
+% \image{Имя файла.расширение}{Подпись к рисунку}{Скейл от ширины текста}
 
-% \image {Имя изображения.расширение}{Подпись к рисунку}{Скейл Изображения}
-
-\newcommand{\image}[3]{
+\newcommand{\image}[3]{%
 \begin{figure}[!htb]
-	\centering
-	\includegraphics[width=#3\textwidth]{#1}
-	\caption{#2}
+    \centering
+    \includegraphics[width=#3\textwidth]{#1}
+    \caption{#2}
 \end{figure}
 }
 
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-
-
-%%%%%%%%%% \codefromfile  %%%%%%%%%%%%%%%%%%
-
-% \codefromfile {Имя файла}
-
-\newcommand{\codefromfile}[2]{
-\begin{code}
-	\inputminted[breaklines=true, framesep=10pt, fontsize=\footnotesize, firstline=1,]{#2}{Listings/#1}
-\end{code}
+%%%%%%%%%%%% \tablecaption %%%%%%%%%%%%%%%%%%
+% МУ: подпись таблицы — НАД таблицей, по левому краю без отступа,
+% «Таблица N.N — Название», TNR 12 пт.
+% Применять перед окружением tabular: \tablecaption{Название}{label}
+\newcommand{\tablecaption}[2]{%
+  \captionsetup{justification=raggedright, singlelinecheck=false, position=above}%
+  \caption{#1}\label{#2}%
 }
 
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%% \codefromfile %%%%%%%%%%%%%%%%%%
+% \codefromfile{Имя файла}{язык}
+\newcommand{\codefromfile}[2]{%
+\begin{code}
+    \inputminted[breaklines=true, framesep=10pt, fontsize=\footnotesize, firstline=1]{#2}{Listings/#1}
+\end{code}
+}

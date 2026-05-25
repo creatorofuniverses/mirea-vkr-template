@@ -1,17 +1,31 @@
-# Libraries
-*.lvlibp
-*.llb
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+missfont.log
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
+# Compiled output
+main.pdf
 
-# Executables
-*.exe
+# minted
+_minted*/
+*.pyg
 
-# Metadata
-*.aliases
-*.lvlps
-.cache/
+# Editor
+.vscode/
+.idea/
+*.swp
+*~

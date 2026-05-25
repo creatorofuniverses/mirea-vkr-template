@@ -12,9 +12,8 @@
 
 \usepackage{setspace}
 
-\usepackage[labelsep=period]{caption}
-
-\usepackage{caption}
+% МУ: подпись «Рисунок 2.1 — Название», разделитель — тире (не точка), без точки в конце.
+\usepackage[labelsep=endash, font={small}, justification=centering]{caption}
 
 \usepackage{graphicx} % пакет для использования графики (чтобы вставлять рисунки, фотографии и пр.)
 
@@ -30,11 +29,9 @@
 
 \usepackage{url} % поддержка url-ссылок
 
-\usepackage{natbib} % менеджер цитирования natlib.
-
-\bibliographystyle{unsrtnat} % выбираем стиль библиографии отсюда: https://www.overleaf.com/learn/latex/Natbib_bibliography_styles
-
-\setcitestyle{authoryear, open={(},close={)}} % Определяем стиль цитирования. Указываем, чтобы цитирование в тексте вставлялось в формате (Автор, год). 
+% МУ: ссылки на источники в тексте — в квадратных скобках с номером (ГОСТ Р 7.0.5-2008).
+\usepackage[backend=biber, style=gost-numeric, language=auto, sorting=none]{biblatex}
+\addbibresource{refs.bib}
 
 \usepackage{multirow} % таблицы с объединенными строками
 
@@ -44,6 +41,10 @@
 
 
 \usepackage{chngcntr} % пакет подписей и нумерации рисунков
+
+\usepackage{titlesec} % настройка заголовков под МУ
+\usepackage{fancyhdr} % колонтитулы (нумерация страниц по центру внизу)
+\usepackage{csquotes} % «ёлочки» для русского текста
 
 
 
